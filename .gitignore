@@ -1,0 +1,8 @@
+/portfolio/
+/START-HERE.txt
+*.zip
+*.pdf
+.env
+.env.*
+Thumbs.db
+.DS_Store
