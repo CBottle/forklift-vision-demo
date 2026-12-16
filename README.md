@@ -2,11 +2,13 @@
 
 가상 물류창고에서 지게차 주변의 보행자를 감지하고, 팔레트 QR로 조회한 화물 정보를 가상 하중표와 대조하는 브라우저 시뮬레이션입니다.
 
-**[데모 HTML 다운로드](https://github.com/CBottle/forklift-vision-demo/raw/refs/heads/main/demo/index.html)** · [실험 결과 보기](#카메라-네-대를-한-화면에-담으면) · [원본 CSV](demo/results.csv)
+**[▶ 브라우저에서 바로 시연하기](https://cbottle.github.io/forklift-vision-demo/demo/)** · [실험 결과 보기](#카메라-네-대를-한-화면에-담으면) · [원본 CSV](demo/results.csv)
 
-다운로드한 `index.html`을 **Edge 또는 Chrome**에서 여세요. 모델과 라이브러리가 파일에 들어 있어 별도 설치가 필요 없습니다. 3D 화면은 WebGL을 사용합니다.
+위 링크나 아래 이미지를 누르면 설치 없이 시뮬레이션이 열립니다. 처음에는 모델을 불러오는 데 시간이 걸릴 수 있습니다. WebGL을 지원하는 **Edge 또는 Chrome**을 권장합니다.
 
-[![전방 보행자가 경고 구역에 진입한 3D 장면과 YOLOv8n 검출 화면, 네 방향의 검증 결과](demo/preview.png)](demo/preview.png)
+[![전방 보행자가 경고 구역에 진입한 3D 장면과 YOLOv8n 검출 화면, 네 방향의 검증 결과. 클릭하면 시뮬레이션이 열립니다.](demo/preview.png)](https://cbottle.github.io/forklift-vision-demo/demo/)
+
+오프라인에서는 [데모 HTML](https://github.com/CBottle/forklift-vision-demo/raw/refs/heads/main/demo/index.html)을 저장한 뒤 브라우저에서 열어 보세요.
 
 ## 먼저 해볼 세 가지
 
